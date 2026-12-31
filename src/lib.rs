@@ -5,7 +5,7 @@ use core::{arch::wasm32, slice};
 const MANIFEST: &[u8] = br#"{
   "id":"org.photocraft.dust-scratch-remover",
   "name":"Dust & Scratch Remover",
-  "version":"0.3.6",
+  "version":"0.3.7",
   "kind":"filter",
   "author":"OpenAI",
   "description":"Bright-only dust and fine-scratch cleanup; preserves dark details using luminance-polarity detection.",
@@ -15,7 +15,7 @@ const MANIFEST: &[u8] = br#"{
     "shadow_reach":{"type":"number","min":0,"max":100,"default":30},
     "strength":{"type":"number","min":0,"max":100,"default":78},
     "edge_protection":{"type":"number","min":0,"max":100,"default":82},
-    "texture_preservation":{"type":"number","min":0,"max":100,"default":78},
+    "texture_preservation":{"type":"number","min":0,"max":100,"default":78}
   },
   "overlap":64,
   "area":"content"
